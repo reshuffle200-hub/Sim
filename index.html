@@ -208,6 +208,7 @@ header{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:stretch}
    Sequence is carried in the colour: red trouble, amber caution, green
    permissive, cyan ringback, grey awaiting reset. */
 .tile{
+  min-width:0;
   background:linear-gradient(180deg,#cdd1c3 0%,#bcc1b3 52%,#b1b6a8 100%);
   border:1px solid #767e6d;border-top-color:#e2e6d8;border-radius:0;
   padding:4px 3px;min-height:44px;aspect-ratio:1.85/1;
@@ -218,7 +219,7 @@ header{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:stretch}
   text-shadow:0 1px 0 rgba(255,255,255,.45);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 4px rgba(0,0,0,.16);
   transition:background .1s linear,color .1s linear,box-shadow .1s linear}
-.tile span{display:block;white-space:nowrap}
+.tile span{display:block;overflow-wrap:anywhere;hyphens:auto}
 /* backlight on */
 .tile.on{color:#2a1c05;text-shadow:0 1px 0 rgba(255,255,255,.35);
   background:linear-gradient(180deg,#ffd071 0%,#f5b02c 45%,#e9a11e 100%);
